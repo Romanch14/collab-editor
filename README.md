@@ -176,18 +176,6 @@ npm run dev
 
 ---
 
-# Screenshots
-
-Add screenshots here after pushing to GitHub.
-
-Example:
-
-- Dashboard
-- Live collaboration
-- Presence system
-- Monaco editor workspace
-
----
 
 # License
 
